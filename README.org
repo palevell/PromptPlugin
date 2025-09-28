@@ -1,0 +1,21 @@
+#+TITLE:	Prompt Plugin
+#+SUBTITLE:	README
+#+DATE:		2025-09-27 15:52:24-04:00
+#+LASTMOD: 2025-09-28 05:17:43-0400 (EDT)
+#+OPTIONS:	toc:nil num:nil
+#+STARTUP:	indent showeverything
+#+CATEGORIES[]:	Projects
+#+TAGS[]:	readme python googleai gemini webbrowser plugin prompting
+
+* Description
+This is a Structured Prompt Design Tool for the Google Gemini AI Flash Image model
+
+** The Core Philosophy: Clean Code, Clean Prompts
+The complexity of the system is managed by the clarity of the structure.
+
+
+* To Do
+
+* URLs:
+- GitHub: https://github.com/palevell/PromptPlugin
+
